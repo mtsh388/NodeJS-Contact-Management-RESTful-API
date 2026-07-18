@@ -272,6 +272,4 @@ This project includes automated tests covering:
 
 ## 📚 Learning Resources
 
-## This project was developed as part of learning RESTful API development using Node.js, Express.js, Prisma ORM, and MySQL, with comprehensive testing using Jest and Supertest. It follows common REST API practices such as request validation, layered architecture, middleware-based authentication, and structured error handling.
-
----
+This project was developed as part of learning RESTful API development using Node.js, Express.js, Prisma ORM, and MySQL, with comprehensive testing using Jest and Supertest. It follows common REST API practices such as request validation, layered architecture, middleware-based authentication, and structured error handling.
