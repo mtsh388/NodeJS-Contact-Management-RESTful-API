@@ -275,16 +275,3 @@ This project includes automated tests covering:
 This project was developed as part of learning RESTful API development using Node.js, Express.js, Prisma ORM, and MySQL, with comprehensive testing using Jest and Supertest. It follows common REST API practices such as request validation, layered architecture, middleware-based authentication, and structured error handling. :contentReference[oaicite:0]{index=0}
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Muhammad Taufiq Syarif Hidayatullah**
-
-- GitHub: https://github.com/mtsh388
-- LinkedIn: https://www.linkedin.com/in/muhammad-taufiq-syarif-hidayatullah/
