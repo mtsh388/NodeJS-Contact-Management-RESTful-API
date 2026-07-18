@@ -1,0 +1,38 @@
+{
+  "name": "belajar-nodejs-resful-api",
+  "version": "1.0.0",
+  "description": "Belajar NodeJS RESful API",
+  "license": "ISC",
+  "author": "Muhammad Taufiq Syarif Hidayatullah",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "jest -i"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.(t|j)sx?$": "babel-jest"
+    }
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "joi": "^18.2.3",
+    "uuid": "^8.3.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@prisma/client": "^5.22.0",
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/supertest": "^7.2.1",
+    "@types/uuid": "^10.0.0",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2",
+    "prisma": "^5.22.0",
+    "supertest": "^7.2.2"
+  }
+}
